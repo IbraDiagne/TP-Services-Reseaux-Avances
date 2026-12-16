@@ -136,7 +136,7 @@ Le script d'initialisation de Kea crée des fonctions et des triggers. Avec la j
 ### 5.3 Initialisation du schéma avec kea-admin
 
 ```bash
-kea-admin db-init mysql -u kea -p passer123 -n kea
+kea-admin db-init mysql -u kea -p ******** -n kea
 ```
 
 ![Figure 10 : initialisation du schéma : status code 0, version 19.0](captures/fig10.png)
@@ -332,7 +332,7 @@ Par rapport à isc-dhcp-server, que j'avais utilisé avant, Kea demande un peu p
       "type": "mysql",
       "name": "kea",
       "user": "kea",
-      "password": "passer123",
+      "password": "********",
       "host": "127.0.0.1",
       "port": 3306
     },

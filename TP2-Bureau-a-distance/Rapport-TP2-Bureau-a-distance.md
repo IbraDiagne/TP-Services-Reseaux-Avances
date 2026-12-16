@@ -206,7 +206,7 @@ Sujet = Émetteur = `DESKTOP-K6HFKA2` : c'est un certificat **auto-signé**, cr�
 > Cause : Windows refuse l'authentification RDP du compte Microsoft (cas fréquent quand on ne s'est connecté au PC qu'avec le PIN Windows Hello : le mot de passe du compte n'est pas connu localement).
 > Solution : créer un **compte local dédié** au RDP, membre du seul groupe « Utilisateurs du Bureau à distance » (PowerShell administrateur) :
 > ```powershell
-> net user rdpuser Rdp2026! /add
+> net user rdpuser * /add
 > Add-LocalGroupMember -SID S-1-5-32-555 -Member rdpuser
 > ```
 > `S-1-5-32-555` est l'identifiant fixe du groupe « Utilisateurs du Bureau à distance », quelle que soit la langue de Windows. C'est aussi une bonne pratique : **principe du moindre privilège** (compte non administrateur, qui n'a que le droit RDP).
