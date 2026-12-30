@@ -10,4 +10,4 @@ El Hadji Ibra Diagne
 - [TP 4 - Service DNS avec BIND9 : primaire, secondaire, intégration Kea et sécurisation](TP4-DNS/Rapport-TP4-DNS.md) (en binôme avec Aminata Gueye)
 
 - [TP 5 - Partage de fichiers SMB/CIFS et Samba entre Windows et Linux](TP5-SMB/Rapport-TP5-SMB.md)
-- [Projet de mi-parcours SMARTTECH - Partie d'Ibra : DHCP, DNS et Samba](Projet-SMARTTECH/Partie-Ibra.md) (en binôme, en cours)
+- [Projet de mi-parcours - Infrastructure réseau SMARTTECH : DHCP, DNS, accès à distance et Samba](Projet-SMARTTECH/Rapport-Projet-SMARTTECH.md) (en binôme avec Aminata Gueye)
